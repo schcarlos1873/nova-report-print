@@ -1,0 +1,6 @@
+/target
+*.pdf
+config.json
+*.token
+.DS_Store
+/output

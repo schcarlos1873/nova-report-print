@@ -1,0 +1,6 @@
+{
+  "server": "http://localhost:8080",
+  "token_file": "nova-report-print.token",
+  "printer": "HP_LaserJet",
+  "timeout_secs": 30
+}

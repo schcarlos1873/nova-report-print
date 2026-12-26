@@ -1,0 +1,29 @@
+[package]
+name = "nova-report-print"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Linha de comando: renderiza relatórios do nova-report-server e imprime (CUPS) ou salva em PDF"
+license = "UNLICENSED"
+publish = false
+
+[[bin]]
+name = "nova-report-print"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env", "wrap_help"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "process", "fs", "io-util"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+lopdf = "0.36"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+dirs = "6"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+tempfile = "3"
+
+[dev-dependencies]
+wiremock = "0.6"
