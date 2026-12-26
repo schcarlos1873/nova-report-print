@@ -108,8 +108,10 @@ Estrutura de agentes em `.claude/` (ver `CLAUDE.md`).
 
 ## Exemplos testados.
 
-``` prompt
+``` bash
 $ ./nova-report-print --report /MES/rotulo_bob_540 --param "bobina=SZ9A0608015001" --pdf-output ../../output/SZ9A0608015001.pdf --config ../../config.json
 
 $ ./nova-report-print --report /Vendas/vendas_zebrado --pdf-output ../../output/etiqueta.pdf --config ../../config.json  
+
+$ cargo run -- --report rotulo_bob_540 --param "bobina=SZ9A0608015001" --pdf-output output/SZ9A0608015001.pdf --config config.json --verbose
 ```
